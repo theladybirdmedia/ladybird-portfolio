@@ -223,6 +223,7 @@ img.av{object-fit:cover}
 .steps{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--line)}
 .steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
 .steps b{font:400 40px/1 "Instrument Serif",serif;color:var(--ac)}.steps p{margin:0;font-size:clamp(18px,2vw,24px);line-height:1.4;color:var(--ink)}
+.ctas{padding:0 0 clamp(40px,6vw,80px)}.ctas .cta2{margin-top:0}
 .cta2{margin-top:28px;background:var(--ink);color:#F2EEE3;border-radius:28px;padding:clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
 .cta2 h3{font-size:clamp(28px,3.4vw,44px)}.cta2 .btn{background:#F2EEE3;color:var(--ink)}
 /* featured + faq */
@@ -309,7 +310,7 @@ footer nav{all:unset;display:flex;flex-wrap:wrap;gap:18px}
 <section id="work" class="worksec"><div class="wrap">
 <div class="lab rv">(02) — Portfolio</div>
 <h2 class="rv">My UGC <em class="s">portfolio</em></h2>
-<p class="lead rv">A few of my favourite brand videos, each made to stop the scroll and move people to act.</p>
+<p class="lead rv">Five of my strongest brand videos, each made to stop the scroll and move people to act.</p>
 <div class="wstack" id="grid"></div>
 </div></section>
 
@@ -320,8 +321,33 @@ footer nav{all:unset;display:flex;flex-wrap:wrap;gap:18px}
 <div class="marq" aria-label="Reviews"><div class="mt" id="m1"></div><div class="mt" id="m1b" aria-hidden="true"></div></div>
 </section>
 
+<section class="ctas"><div class="wrap"><div class="cta2 rv"><h3>Like what you see? <em class="s" style="color:var(--acs)">Let's make yours next.</em></h3><a href="#contact" class="btn">Work with me<i>→</i></a></div></div></section>
+
+<section id="story" class="worksec"><div class="wrap">
+<div class="lab rv">(04) — Featured story</div>
+<h2 class="rv">400K+ views from <em class="s">one honest video</em></h2>
+<div class="cs" id="cs0"></div>
+</div></section>
+
+<section class="ctas"><div class="wrap"><div class="cta2 rv"><h3>Want results like this <em class="s" style="color:var(--acs)">for your brand?</em></h3><a href="#contact" class="btn">Work with me<i>→</i></a></div></div></section>
+
+<section id="work2" class="worksec"><div class="wrap">
+<div class="lab rv">(05) — More work</div>
+<h2 class="rv">More of my <em class="s">brand videos</em></h2>
+<div class="wstack" id="grid2"></div>
+</div></section>
+
+<section id="reviews2" class="rvw"><div class="wrap">
+<div class="lab rv">(06) — More reviews</div>
+<div class="rhead"><h2 class="rv">What people <em class="s">keep saying</em></h2></div>
+</div>
+<div class="marq rev" aria-label="More reviews"><div class="mt" id="m2"></div><div class="mt" id="m2b" aria-hidden="true"></div></div>
+</section>
+
+<section class="ctas"><div class="wrap"><div class="cta2 rv"><h3>Ready to stop the scroll? <em class="s" style="color:var(--acs)">Let's talk about your brand.</em></h3><a href="#contact" class="btn">Work with me<i>→</i></a></div></div></section>
+
 <section id="services" class="svc"><div class="wrap">
-<div class="lab rv">(04) — Services</div>
+<div class="lab rv">(07) — Services</div>
 <h2 class="rv">Ways to collaborate <em class="s">with me</em></h2>
 <p class="lead rv">Simple packages, each scripted, shot and edited by me.</p>
 <div class="pk" id="pk"></div>
@@ -329,22 +355,22 @@ footer nav{all:unset;display:flex;flex-wrap:wrap;gap:18px}
 </div></section>
 
 <section><div class="wrap">
-<div class="lab rv">(05) — Brand stories</div>
+<div class="lab rv">(08) — Brand stories</div>
 <h2 class="rv">The thinking <em class="s">behind the work</em></h2>
 <p class="intro rv">If you're looking for someone to simply make videos, there are plenty of creators out there. But if you're looking for someone who thinks strategically, tells stories people relate to, and creates content that supports real business goals, I'd love to work with you.</p>
 <div class="cs" id="cs"></div>
 </div></section>
 
 <section id="process" class="worksec"><div class="wrap">
-<div class="lab rv">(06) — Process</div>
+<div class="lab rv">(09) — Process</div>
 <h2 class="rv">How I'll execute your brief <em class="s">when we work together</em></h2>
 <ol class="steps" id="steps"></ol>
-<div class="cta2 rv"><h3>Have a launch coming up? <em class="s" style="color:var(--acs)">Let's map it out.</em></h3><a href="#contact" class="btn">Start a brief<i>→</i></a></div>
+<div class="cta2 rv"><h3>Have a launch coming up? <em class="s" style="color:var(--acs)">Let's map it out.</em></h3><a href="#contact" class="btn">Work with me<i>→</i></a></div>
 </div></section>
 
 <section><div class="wrap" style="max-width:900px">
 <div>
-<div class="lab rv">(07) — FAQ</div>
+<div class="lab rv">(10) — FAQ</div>
 <h2 class="rv" style="font-size:clamp(38px,4.6vw,58px)">Questions, <em class="s">answered</em></h2>
 <div id="faq" class="rv" style="margin-top:28px"></div>
 </div>
@@ -376,18 +402,23 @@ const t1=words.map((w,i)=>`<span class="w">${H(w)}</span>${i%2?'<span class="thu
 const t2=['Now booking December & January campaigns','Available to work with brands','Replies immediately','Scripted · Shot · Edited in-house'].map(w=>`<span class="w">${H(w)}</span><span class="w">✶</span>`).join('');
 ['t1','t1b'].forEach(id=>document.getElementById(id).innerHTML=t1);['t2','t2b'].forEach(id=>document.getElementById(id).innerHTML=t2+t2);
 const work=[['Finance · Promo',"\"I Won't Touch This Savings\"",'Renmoney','renmoney','urubWZbZisM','Promote Renmoney\'s savings product.','A funny, relatable talking-head video about breaking your own savings promises.'],['Lifestyle vlog','A Day in the Life of a Content Creator','Oraimo','oraimo','dkxwkOALWIM','Feature Oraimo naturally in a creator\'s everyday life.','A funny, self-motivating day-in-the-life vlog. Oraimo loved it and commented on the post.'],['Storytelling ad','One Mad Idea','ThinqScribe','thinqscribe','_w0JvLaaqao','Get students signing up to ThinqScribe.','A storytelling ad that starts with student struggles, then demos the platform.'],['Product demo','Itchy After Shaving?','Nivekplus','nivekplus','WgFIyTZPhbY','Create demand and awareness for Nivekplus products.','A POV skit on after-shave itching, then a hair removal cream demo.'],['Food & drinks','When Lagos Heat Drains Your Brain','Boba HQ','boba','CSiWeNiiAT4','Get people interested in Boba HQ\'s boba tea.','A Lagos-heat story that ends with the first refreshing sip.'],['Lifestyle','2 Months, 6 Days and 10 Minutes','Hollandia Yogurt','hollandia','nRe0KLk-1_E','Show Hollandia Yogurt as part of everyday life.','A dramatic, twisty lifestyle story with the yogurt as the hero.'],['Hair care','Wash Day, Made Simple','Borah Naturals','borah','CM2xlRtNEgs','Show how Borah Naturals products work on natural hair.','A relatable wash-day routine from before to after, with the butter and oil as the stars.'],['Ad remake','Mama Do Good, Revisited','Indomie Nigeria','indomie','8zCGe25mbJE','Bring back the classic Indomie \"Mama Do Good\" ad.','A shot-for-shot nostalgia remake with real schoolchildren.'],['Talking head','Your DMs Should Be Full','TheLadyBird','talking-head','y-Me0x31DTs','Get businesses to book my UGC services.','A direct-to-camera pitch showing real client enquiries.'],['Skincare',"Can't I Just Wake Up and Blow?",'Aish Naturals','glow-up','ilZ0EURDdvg','Show Aish Naturals skincare as part of a real daily routine.','A morning shower and skincare routine told as a glow-up story, ending on glowing skin.']];
-document.getElementById('grid').innerHTML=work.map((w,i)=>`<article class="wc" style="z-index:${i+1}"><a class="wv" href="${YT(w[4])}" data-yt="${w[4]}" target="_blank" rel="noopener" aria-label="Play: ${H(w[1])}" style="background:${P(w[3])}"><span class="pb"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M6 4l8 5-8 5z" fill="#fff"/></svg></span></a><div class="wi"><span class="n">${String(i+1).padStart(2,'0')} / ${String(work.length).padStart(2,'0')}</span><span class="tag">${H(w[0])}</span><h3>${H(w[1])}</h3><p class="br">${H(w[2])}</p><p class="ds"><b>Brief:</b> ${H(w[5])}</p><p class="ds"><b>The video:</b> ${H(w[6])}</p><a class="btn" href="${YT(w[4])}" data-yt="${w[4]}" target="_blank" rel="noopener">Watch video<i>→</i></a></div></article>`).join('');
+const wcard=(w,i)=>`<article class="wc" style="z-index:${i+1}"><a class="wv" href="${YT(w[4])}" data-yt="${w[4]}" target="_blank" rel="noopener" aria-label="Play: ${H(w[1])}" style="background:${P(w[3])}"><span class="pb"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M6 4l8 5-8 5z" fill="#fff"/></svg></span></a><div class="wi"><span class="n">${String(i+1).padStart(2,'0')} / ${String(work.length).padStart(2,'0')}</span><span class="tag">${H(w[0])}</span><h3>${H(w[1])}</h3><p class="br">${H(w[2])}</p><p class="ds"><b>Brief:</b> ${H(w[5])}</p><p class="ds"><b>The video:</b> ${H(w[6])}</p><a class="btn" href="${YT(w[4])}" data-yt="${w[4]}" target="_blank" rel="noopener">Watch video<i>→</i></a></div></article>`;
+document.getElementById('grid').innerHTML=work.slice(0,5).map(wcard).join('');
+document.getElementById('grid2').innerHTML=work.slice(5).map((w,i)=>wcard(w,i+5)).join('');
 const cards=[...document.querySelectorAll('.wc')];
 const stackFx=()=>{cards.forEach((c,i)=>{const nx=cards[i+1];if(!nx)return;const d=nx.getBoundingClientRect().top-c.getBoundingClientRect().top,h=c.offsetHeight,p=Math.min(1,Math.max(0,1-d/h));c.style.transform=`scale(${1-p*.06})`;c.style.filter=`brightness(${1-p*.35})`})};
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('scroll',stackFx,{passive:true});stackFx()}
 const pk=[['Single UGC video','One video built to stop the scroll.',['30–60 second video','Script and hook','1 round of edits','Raw files on request'],'2 days (after receiving the product, where necessary)'],['UGC bundle','2–3 videos for one product or campaign.',['2–3 UGC videos','Different hooks and angles to test','Script for each video','1 round of edits per video'],'3–5 days'],['On-site video','I come to your space in Lagos.',['Shot at your store, restaurant or space','Script and hook','1 round of edits','Fee depends on the number of videos'],'At least 2 days after the shoot, depending on the number of videos'],['Monthly retainer','Consistent content, every week.',['2 videos a week','Content plan and scripts','Or we can work according to your demands'],'A week ahead, so next week\'s videos are ready before the week starts']];
 document.getElementById('pk').innerHTML=pk.map(p=>`<article class="rv"><h3>${H(p[0])}</h3><p>${H(p[1])}</p><ul>${p[2].map(x=>`<li>${H(x)}</li>`).join('')}</ul><p class="dl"><b>Delivery:</b> ${H(p[3])}</p><a href="#contact">Enquire</a></article>`).join('');
 const cs=[['Hair Wonder','Hair care','Great products, but most content online felt like forced advertising and never answered "Why should I trust this brand with my hair?"','I documented my own hair journey from day one, sharing honest updates on how the products felt, smelled and worked, so people could watch the progress instead of hearing claims.',['~10,000 organic views','20+ buyers, 60%+ repeat']],["Nenny's Declutter",'Pre-owned furniture','When buying second-hand furniture online, the first question isn\'t the price. It\'s "can I trust this seller?"','I visited the location, inspected the furniture myself, asked questions and shared my honest buying experience from start to finish.',['400,000+ views (organic + ads)','2,401 new followers','705 saves · 449 shares'],[['nennys-declutter','Instagram insights for the Nenny\'s Declutter collab reel: 418,827 views, 6.4K likes, 285 comments, 449 shares, 705 saves, 2,401 profile activity',630,900],['nennys-declutter-follows','Instagram insights for the same reel: 418,827 views, 198,820 reach, 7,835 interactions and 2,401 follows',630,1199]]],['The BloomCore Badagry','Community event','Event promos followed a familiar pattern of announcements and dance challenges, and did not address the real barrier to attending.','I created emotional talking-head videos that promoted what the event stood for, and messaging that invited local businesses to sponsor.',['11,000+ views','50+ registrations','7× earlier promos'],[['bloomcore-badagry','TikTok analytics for a BloomCore Badagry video: 6,038 views, 764 likes, 94 comments, 114 shares, 69 saves and 78 new followers',527,900]]],['Aish Naturals','Skincare','The founder asked for pretty content, but products were shown one at a time, with no story behind the results.','I proposed three videos with distinct jobs: a full routine, a serum aesthetic and an honest review of my own experience.',['1 video run as ads','70+ qualified leads','Returned as a client']],['ThinqScribe','EdTech','Explaining AI features alone would not make students feel the platform understood them.','Problem-first storytelling: deadlines and supervisor stress first, then ThinqScribe as the natural fix, plus real product demos.',['85+ website sign-ups','3 videos + demo','1 extra video commissioned']]];
-document.getElementById('cs').innerHTML=cs.map((c,i)=>`<div class="ci${i===0?' open':''}"><button aria-expanded="${i===0}" aria-controls="cs${i}"><h3>${H(c[0])}</h3><span class="k">${H(c[1])}</span><span class="pl" aria-hidden="true">+</span></button><div class="body" id="cs${i}"><div class="in"><div class="cols"><div><p><b>The problem.</b> ${H(c[2])}</p><p><b>What I did.</b> ${H(c[3])}</p></div><div><ul>${c[4].map(x=>`<li>${H(x)}</li>`).join('')}</ul>${c[5]?`<figure class="proof"><div class="pi">${c[5].map(x=>`<img src="proof/${x[0]}.jpg" alt="${H(x[1])}" width="${x[2]}" height="${x[3]}" loading="lazy">`).join('')}</div><figcaption>${c[5].length>1?'Screenshots':'Screenshot'} from the post's insights</figcaption></figure>`:''}</div></div></div></div></div>`).join('');
+const csH=(list,pre)=>list.map((c,i)=>`<div class="ci${i===0?' open':''}"><button aria-expanded="${i===0}" aria-controls="${pre}${i}"><h3>${H(c[0])}</h3><span class="k">${H(c[1])}</span><span class="pl" aria-hidden="true">+</span></button><div class="body" id="${pre}${i}"><div class="in"><div class="cols"><div><p><b>The problem.</b> ${H(c[2])}</p><p><b>What I did.</b> ${H(c[3])}</p></div><div><ul>${c[4].map(x=>`<li>${H(x)}</li>`).join('')}</ul>${c[5]?`<figure class="proof"><div class="pi">${c[5].map(x=>`<img src="proof/${x[0]}.jpg" alt="${H(x[1])}" width="${x[2]}" height="${x[3]}" loading="lazy">`).join('')}</div><figcaption>${c[5].length>1?'Screenshots':'Screenshot'} from the post's insights</figcaption></figure>`:''}</div></div></div></div></div>`).join('');
+const feat=cs.splice(1,1);document.getElementById('cs0').innerHTML=csH(feat,'cf');document.getElementById('cs').innerHTML=csH(cs,'cs');
 document.querySelectorAll('.ci button').forEach(b=>b.onclick=()=>{const c=b.parentElement,o=c.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 const rv1=[{img:'fogg',n:'FOGG Nigeria',src:'Instagram DM'},{img:'oraimo',n:'Oraimo',src:'Instagram comment'},{img:'fcl',n:'FCL Team',src:'Email'},{q:'We love the videos you created for our business! We used two of them to run ads and got very reasonable conversions. You’ve shot three for us already, and we’re coming back for a fourth.',n:'ThinqScribe',src:'Brand client',logo:'thinqscribe'},{img:'brand-dm',n:'Brand client',src:'Instagram DM'},{img:'whatsapp-brand',n:'Brand client',src:'WhatsApp'},{img:'olagunju',n:'Olagunju Ella',src:'WhatsApp'},{img:'follower',n:'A follower',src:'WhatsApp'}];
 const rc=a=>a.map(x=>x.img?`<figure class="rc shot"><div class="frame"><img src="reviews/${x.img}.jpg" alt="Screenshot of a review from ${H(x.n)}" loading="lazy"></div><figcaption><b>${H(x.n)}</b><span class="src">${H(x.src)}</span></figcaption></figure>`:`<article class="rc"><span class="src">${H(x.src)}</span><p class="q">“${H(x.q)}”</p><div class="who"><img class="av" src="brands/${x.logo}.png" alt=""><span><b>${H(x.n)}</b></span></div></article>`).join('');
-['m1','m1b'].forEach(id=>document.getElementById(id).innerHTML=rc(rv1.concat(rv1)));
+const rvA=[0,1,2,3,6].map(i=>rv1[i]),rvB=[4,5,7].map(i=>rv1[i]);
+['m1','m1b'].forEach(id=>document.getElementById(id).innerHTML=rc(rvA.concat(rvA)));
+['m2','m2b'].forEach(id=>document.getElementById(id).innerHTML=rc(rvB.concat(rvB,rvB)));
 const steps=['We talk through your product and audience, and I go through your brief.','I share the scripts in a clear, visual way, so you have a mental picture of the video before I shoot.','I shoot, edit and send you the draft for corrections.','Then I deliver the final, high-quality video.'];
 document.getElementById('steps').innerHTML=steps.map((s,i)=>`<li class="rv"><b>0${i+1}</b><p>${H(s)}</p></li>`).join('');
 const faq=[["What's your typical turnaround?",'A single video is delivered within 3 working days of receiving your product. If you\'re ordering more than one video, allow 3–5 working days. Rush delivery is available on request.'],['Do you work with small or new brands?','I work with brands that are ready to build.'],['Can we use the content in our own ads?','Yes. Ad usage rights can be added to any package. Just tell me where and how long you plan to run them, and we will discuss the terms and fees.'],['Do you need to visit our location?','Only when the brand asks for it, and it comes at an extra cost depending on the location.'],['How many revisions do I get?','Each video includes one round of edits, so we get it right without endless back-and-forth.'],['How do payments work?','70% to confirm the booking, 30% before final delivery.']];
